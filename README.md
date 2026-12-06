@@ -4,7 +4,7 @@
 
 > **Vision:** Building the world's premier AI Server OS — and awakening a self-evolving digital civilization.
 
-Aegyce is designed for installation on an existing operating system and for delivery as Aegyce OS, a complete native Linux distribution. Both forms use the same system-level AI Harness core to organize model calls, tool use, and execution around user requirements. Aegyce OS 1.0 and its 1.0.0 components are in development and testing. The four core features below describe the intended behavior.
+Aegyce is designed for installation on an existing operating system and for delivery as Aegyce OS, a complete native Linux distribution. Both forms use the same system-level AI Harness core to organize model calls, tool use, and execution around user requirements. Aegyce OS 1.0 and its components, all at version 1.0, are in development and testing. The four core features below describe the intended behavior.
 
 - **Self-evolution**: Analyze work records and feedback to improve existing agents and create specialized agents. Validate candidate changes before adopting a new version, without inheriting permissions from past work.
 
