@@ -4,38 +4,32 @@
 
 > **愿景：** 打造世界上最好的 AI 服务器操作系统，唤醒一个持续进化的数字文明。
 
-Aegyce 是运行于用户态的系统级 AI Harness 核心框架，提供两种产品形态：安装到已有操作系统中运行，或作为完整适配的原生 Linux 发行版 **Aegyce OS** 交付。两种形态共用同一套 Rust 核心框架，围绕用户需求统一编排模型调用、工具执行、权限控制与持久化状态。当前 **1.0** 版本独立交付 **Aegyce OS 1.0**，操作系统、共享运行时服务与内置 Agent 能力包统一采用 `1.0` 版本号。
+**Aegyce（灵境）** 是面向未来的原生 AI 操作系统与系统级智能协同平台。你只需以自然语言表达目标，Aegyce 即可自主规划、跨本地与多机环境调度专业智能体协同执行、由系统统一守护安全与隐私边界，并对交付结果完成闭环核验。
 
 访问官方网站：[aegyce.com](https://aegyce.com)。
 
-## 核心特性
+## 两种产品形态
 
-- **自进化**：依据历史执行记录与反馈改进 Agent 的规则、提示词、知识库与执行策略，并构建面向特定领域的专业 Agent。候选变更须经独立验证后方可采用，且不继承历史任务的授权。
-- **安全**：通过代码强制执行身份认证、权限边界、运行隔离、**SELinux Enforcing** 与本地数据保护。发送给外部大模型前，敏感源数据与替换映射表（`⟪AEG-REF:...⟫`）严格留在本地；`.agt` 能力包验签与未认证导入审批均采用本地 **PAM** 复验机制。
-- **自组织**：遵循 `Requirement` → `Agent` → `Workspace` → `Task` 分级架构。需求层由 7 项逻辑 Role 在持久连续会话中统筹规划、委派与验收，Agent 下的 Workspace 保持无 Role 的纯隔离执行职责；跨主机协作通过 `aegyce-peer` 建立 **TCP+mTLS** 通道，各节点始终保留独立的本地权限与资源配额边界。
-- **精准决策**：明确规则由代码判定，语义理解与不确定研判按需调用本地或远程决策模型；所有执行动作发出前均由框架代码核验身份、权限、资源预算与前置条件。
+Aegyce 贯通系统级运行时服务、交互界面与面向未来的内核级扩展能力，以两种统一形态交付：
 
-## Aegyce OS 1.0 能力概览
+- **完整 Aegyce OS**：端到端为 AI 原生协同打造的独立原生 Linux 操作系统发行版。
+- **已有 Linux 系统部署**：在现有 Linux 主机上自动部署 Aegyce 系统服务、前端控制台及可选内核模块。
 
-| 维度 | Aegyce OS 1.0 基线能力 |
-| --- | --- |
-| 发行形态与内核 | 独立原生 Linux 发行版（**Aegyce OS 1.0**），基于 **Linux 6.6 内核** |
-| 核心运行时 | **Rust** 主协调框架与 systemd 托管的共享运行时服务（统一版本 `1.0`） |
-| 终端交互界面 | **玄墨（Ink）**与**暖纸（Paper）**双主题 **TUI**，结合深度定制双平面 `tmux` **终端控制面板**，本机终端与 SSH 统一支持键盘与鼠标操作 |
-| 内置认证 Agent | 6 个官方签名的 `1.0` 版本内置 Agent：`Aesy`（通用执行）、`Aeco`（多 Agent 与跨机协同）、`AppCompat`（应用运行环境诊断与兼容适配）、`CodeCraft`（工作区代码开发与测试）、`DocCraft`（技术文档与公文撰写）、`SysOps`（系统诊断与受控修复） |
-| 受控开发与运行环境 | 内置 4 套受控 Python（`3.11`、`3.12`、`3.13`、`3.14`，默认主力 `3.12`），以及原生 C/C++ 与 Rust 工具链 |
-| 公文处理工作流 | 内置符合 GB/T 9704—2012 规范的公文起草、交互式终端预览，以及可直接打印的 **PDF** 与 **SVG** 导出能力 |
-| 跨主机协作 | 通过 `aegyce-peer` 提供节点配对与基于 **TCP+mTLS** 的跨实例任务协同 |
+## 四项核心特性
 
-Aegyce 的长期方向是通用 AI 操作系统。当前框架运行于用户态，不替代操作系统内核，也不涉及基础大模型权重训练。
+- **自进化**：基于执行反馈持续沉淀与优化智能体技能、策略及领域能力，经受控核验后按版本采用并支持随时回退。
+- **安全**：将身份认证、权限边界、运行隔离与本地优先的数据保护作为系统底层不变量，全链路可控可审计。
+- **自组织**：围绕用户目标自动协调多角色分工、隔离工作区与跨主机节点协同，让每个智能体专注自身擅长领域。
+- **精准决策**：以确定性系统规则兜底，结合本地优先智能与按需远程模型协同，兼顾响应速度、准确度与资源效率。
 
-## 生态与公开仓库
+## 开源生态与公开仓库
 
-- **官方网站**：[aegyce.com](https://aegyce.com)
-- **`.agt` 打包工具与库**：[Aegyce/agt](https://github.com/Aegyce/agt) 提供独立的纯 Rust `agt`（`1.0`）命令行工具与库，用于创建、打包、签名、验证、查看与安全解包 `.agt` Agent 能力包。
-- **通用 Agent 仓库（`.agt` 发行）**：[Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) 维护 Aegyce OS 的内置通用 Agent `Aesy`（`1.0`）。Aegyce 各 Agent 仓库通过 GitHub Releases 分发已签名的 `.agt` 交付包（例如 [Aesy Releases](https://github.com/Aegyce/agent-aesy/releases) 发布的 `aesy-1.0.agt`）。
-- **官方 `.agt` 市场**：[Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) 维护官方 `.agt` Agent 目录（`catalog.json`）、Release 校验锁定索引与公开验签根（`trust/`），并提供在其他 AI 工具中直接使用 `.agt` 能力包的指南。
-- **问题反馈**：通过 [项目 Issue 列表](https://github.com/Aegyce/Aegyce/issues) 提交建议或反馈问题。
+- **官方网站**：[aegyce.com](https://aegyce.com) — 产品总览、交互控制台演示、智能体市场、部署形态与使用/开发指南。
+- **官方 `.agt` 智能体市场**：[Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) — 官方 `.agt` 智能体目录、信任根及面向其他 AI 工具的跨平台复用指南。
+- **`.agt` 打包工具链**：[Aegyce/agt](https://github.com/Aegyce/agt) — 独立的 `.agt` 能力包创建、打包、签名、验证与解包命令行工具及库。
+- **通用智能体（`Aesy`）**：[Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) — 官方内置通用智能体，通过 GitHub Releases 分发签名 `.agt` 包。
+- **多仓开发环境清单**：[Aegyce/manifest](https://github.com/Aegyce/manifest) — 官方 `git-repo` 清单仓库，用于一键同步 Aegyce 开源开发环境。
+- **反馈与建议**：欢迎在 [Issue 列表](https://github.com/Aegyce/Aegyce/issues) 提交建议或反馈问题。
 
 ## 许可协议
 
