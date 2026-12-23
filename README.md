@@ -2,9 +2,11 @@
 
 [![English (current)](https://img.shields.io/badge/English-8C2F39?style=flat-square)](README.md) [![简体中文 (available)](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-555555?style=flat-square)](README.zh-CN.md)
 
+> **Requirement is all you need.**
+>
 > **Vision:** Building the world's premier AI Server OS — and awakening a self-evolving digital civilization.
 
-**Aegyce** is a next-generation native AI Operating System and system-level intelligence platform built for autonomous multi-agent collaboration. Express intent in natural language, and Aegyce plans, coordinates specialized agents across local and multi-machine environments, enforces system-wide trust boundaries, and verifies every outcome.
+**Aegyce** is a next-generation native AI Operating System built for autonomous multi-agent collaboration. Just state what you need: Aegyce breaks down the work, assigns the right specialized agents across local and multi-machine environments, guards your permissions and privacy at every step, and verifies every outcome.
 
 Visit the official website at [aegyce.com](https://aegyce.com).
 
@@ -13,21 +15,21 @@ Visit the official website at [aegyce.com](https://aegyce.com).
 Aegyce spans system services, interactive tooling, and extensible OS-level capabilities across two unified delivery forms:
 
 - **Aegyce OS**: A complete, independent native Linux operating system distribution tailored end-to-end for AI-native workflows.
-- **Deploy on Existing Linux**: Automated deployment of Aegyce's AI services, frontend console, and optional kernel modules onto existing Linux systems.
+- **Install on Existing Linux**: Automated installation of Aegyce's AI services, frontend console, and optional kernel modules onto existing Linux systems.
 
 ## Core Pillars
 
-- **Self-Evolution**: Continuously refines agent skills, strategies, and domain capabilities through controlled verification and versioned adoption.
-- **Security**: Enforces identity, authorization, execution isolation, and local-first data protection as foundational system invariants.
-- **Self-Organization**: Orchestrates complex goals seamlessly across specialized agents, isolated workspaces, and interconnected peer machines.
-- **Precise Decision-Making**: Unites deterministic system controls with local-first intelligence and on-demand remote models for fast, reliable execution.
+- **Self-Evolution**: Agents learn from real usage, upgrade only after passing safety checks, and roll back cleanly at any time.
+- **Security**: Identity, permissions, execution isolation, and local-first privacy are enforced by the system so agents never cross your boundaries.
+- **Self-Organization**: Breaks down complex goals across specialized agents, isolated workspaces, and interconnected peer machines automatically.
+- **Precise Decision-Making**: Runs fast everyday judgments locally first and reaches out to remote models only when needed.
 
 ## Open Ecosystem
 
-- **Official Website**: [aegyce.com](https://aegyce.com) — Overview, live interactive console showcase, `.agt` ecosystem, deployment forms, and guides.
+- **Official Website**: [aegyce.com](https://aegyce.com) — Overview, live interactive console showcase, Agent Marketplace, `agt` CLI, downloads, and online manuals.
 - **Official `.agt` Marketplace**: [Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) — Official `.agt` agent catalog, trust roots, and cross-AI `.agt` integration guides.
 - **`.agt` Packaging Toolchain**: [Aegyce/agt](https://github.com/Aegyce/agt) — Standalone CLI and library for creating, packing, signing, verifying, and unpacking `.agt` agent packages.
-- **General-Purpose Agent (`Aesy`)**: [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) — Official built-in general-purpose agent distributed as signed `.agt` GitHub Releases.
+- **Local General-Purpose Agent (`Aesy`)**: [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) — Built-in general-purpose agent for local single-host workflows, distributed as signed `.agt` GitHub Releases.
 - **Multi-Repo Developer Manifest**: [Aegyce/manifest](https://github.com/Aegyce/manifest) — Official `git-repo` manifest for synchronizing Aegyce's open-source developer workspace.
 - **Feedback & Issues**: Share ideas or report issues in the [issue tracker](https://github.com/Aegyce/Aegyce/issues).
 
