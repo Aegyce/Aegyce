@@ -32,6 +32,7 @@ Aegyce 的长期方向是通用 AI 操作系统。当前框架运行于用户态
 ## 生态与公开仓库
 
 - **官方网站**：[aegyce.com](https://aegyce.com)
+- **`.agt` 打包工具与库**：[Aegyce/agt](https://github.com/Aegyce/agt) 提供独立的纯 Rust `agt`（`1.0`）命令行工具与库，用于创建、打包、签名、验证、查看与安全解包 `.agt` Agent 能力包。
 - **通用 Agent 仓库（`.agt` 发行）**：[Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) 维护 Aegyce OS 的内置通用 Agent `Aesy`（`1.0`）。Aegyce 各 Agent 仓库通过 GitHub Releases 分发已签名的 `.agt` 交付包（例如 [Aesy Releases](https://github.com/Aegyce/agent-aesy/releases) 发布的 `aesy-1.0.agt`）。
 - **官方 `.agt` 市场**：[Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) 维护官方 `.agt` Agent 目录（`catalog.json`）、Release 校验锁定索引与公开验签根（`trust/`），并提供在其他 AI 工具中直接使用 `.agt` 能力包的指南。
 - **问题反馈**：通过 [项目 Issue 列表](https://github.com/Aegyce/Aegyce/issues) 提交建议或反馈问题。

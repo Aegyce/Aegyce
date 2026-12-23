@@ -32,6 +32,7 @@ The long-term direction is a general-purpose AI OS. The current framework runs i
 ## Ecosystem & Repositories
 
 - **Official Website**: [aegyce.com](https://aegyce.com)
+- **`.agt` Packaging CLI & Library**: [Aegyce/agt](https://github.com/Aegyce/agt) provides the standalone Rust `agt` (`1.0`) CLI and library for creating, packing, signing, verifying, inspecting, and unpacking `.agt` agent packages.
 - **General-purpose Agent (`.agt` Distribution)**: [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) maintains `Aesy`, Aegyce OS's built-in general-purpose agent (`1.0`). Aegyce agent repositories distribute signed `.agt` packages through GitHub Releases (for example, `aesy-1.0.agt` on [Aesy Releases](https://github.com/Aegyce/agent-aesy/releases)).
 - **Official `.agt` Marketplace**: [Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) maintains the official `.agt` agent catalog (`catalog.json`), release checksum locks, public publisher trust roots (`trust/`), and a practical guide for using `.agt` packages with other AI tools.
 - **Feedback & Issues**: Report issues or share feedback in the [project issue tracker](https://github.com/Aegyce/Aegyce/issues).
