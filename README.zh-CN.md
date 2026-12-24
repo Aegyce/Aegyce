@@ -29,9 +29,19 @@ Aegyce 贯通系统级服务、交互控制台与面向未来的内核级扩展�
 - **官方网站**：[aegyce.com](https://aegyce.com) — 产品总览、交互控制台演示、智能体市场、AGT 工具、下载安装与在线手册。
 - **官方 `.agt` 智能体市场**：[Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) — 官方 `.agt` 智能体目录、信任根及面向其他 AI 工具的跨平台复用指南。
 - **`.agt` 打包工具链**：[Aegyce/agt](https://github.com/Aegyce/agt) — 独立的 `.agt` 能力包创建、打包、签名、验证与解包命令行工具及库。
-- **本机通用智能体（`Aesy`）**：[Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) — 面向本机非跨系统场景的官方内置通用智能体，通过 GitHub Releases 分发签名 `.agt` 包。
 - **多仓开发环境清单**：[Aegyce/manifest](https://github.com/Aegyce/manifest) — 官方 `git-repo` 清单仓库，用于一键同步 Aegyce 开源开发环境。
 - **反馈与建议**：欢迎在 [Issue 列表](https://github.com/Aegyce/Aegyce/issues) 提交建议或反馈问题。
+
+### 开源智能体（`1.0` 签名 `.agt`）
+
+| 智能体 | 类型 | 仓库 | 职责 |
+| --- | --- | --- | --- |
+| **Aesy** | 内置通用 | [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) | 面向本机非跨系统场景的内置通用智能体。 |
+| **Aeco** | 跨系统协作 | [Aegyce/agent-aeco](https://github.com/Aegyce/agent-aeco) | 面向跨系统场景的本机内置协作智能体，负责多智能体编排与跨主机转交。 |
+| **AppCompat** | 领域智能体 | [Aegyce/agent-app-compat](https://github.com/Aegyce/agent-app-compat) | 诊断并适配 ELF 程序、脚本与软件包，使其顺利运行于 Aegyce OS。 |
+| **CodeCraft** | 领域智能体 | [Aegyce/agent-codecraft](https://github.com/Aegyce/agent-codecraft) | 承担代码仓库测绘、检索、原子编辑、测试调试与代码重构任务。 |
+| **DocCraft** | 领域智能体 | [Aegyce/agent-doccraft](https://github.com/Aegyce/agent-doccraft) | 承担技术文档、发布说明及 GB/T 9704—2012 中文公文的起草与审校。 |
+| **SysOps** | 领域智能体 | [Aegyce/agent-sysops](https://github.com/Aegyce/agent-sysops) | 承担主机健康监测、容量趋势预测、故障诊断与带检查点的受控修复。 |
 
 ## 许可协议
 

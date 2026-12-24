@@ -29,9 +29,19 @@ Aegyce spans system services, interactive tooling, and extensible OS-level capab
 - **Official Website**: [aegyce.com](https://aegyce.com) — Overview, live interactive console showcase, Agent Marketplace, `agt` CLI, downloads, and online manuals.
 - **Official `.agt` Marketplace**: [Aegyce/aegyce-marketplace](https://github.com/Aegyce/aegyce-marketplace) — Official `.agt` agent catalog, trust roots, and cross-AI `.agt` integration guides.
 - **`.agt` Packaging Toolchain**: [Aegyce/agt](https://github.com/Aegyce/agt) — Standalone CLI and library for creating, packing, signing, verifying, and unpacking `.agt` agent packages.
-- **Local General-Purpose Agent (`Aesy`)**: [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) — Built-in general-purpose agent for local single-host workflows, distributed as signed `.agt` GitHub Releases.
 - **Multi-Repo Developer Manifest**: [Aegyce/manifest](https://github.com/Aegyce/manifest) — Official `git-repo` manifest for synchronizing Aegyce's open-source developer workspace.
 - **Feedback & Issues**: Share ideas or report issues in the [issue tracker](https://github.com/Aegyce/Aegyce/issues).
+
+### Open-Source Agents (`1.0` Signed `.agt`)
+
+| Agent | Kind | Repository | Role |
+| --- | --- | --- | --- |
+| **Aesy** | General | [Aegyce/agent-aesy](https://github.com/Aegyce/agent-aesy) | Built-in general-purpose agent for local single-host workflows. |
+| **Aeco** | Collaboration | [Aegyce/agent-aeco](https://github.com/Aegyce/agent-aeco) | Built-in local cross-system collaboration agent for multi-agent orchestration and peer handoffs. |
+| **AppCompat** | Domain | [Aegyce/agent-app-compat](https://github.com/Aegyce/agent-app-compat) | Diagnose and adapt ELF binaries, scripts, and packages to run cleanly on Aegyce OS. |
+| **CodeCraft** | Domain | [Aegyce/agent-codecraft](https://github.com/Aegyce/agent-codecraft) | Software engineering agent for repository mapping, search, atomic edits, and testing. |
+| **DocCraft** | Domain | [Aegyce/agent-doccraft](https://github.com/Aegyce/agent-doccraft) | Technical documentation, release notes, and GB/T 9704—2012 official document authoring. |
+| **SysOps** | Domain | [Aegyce/agent-sysops](https://github.com/Aegyce/agent-sysops) | System health telemetry, capacity forecasting, fault diagnosis, and checkpointed remediation. |
 
 ## License
 
